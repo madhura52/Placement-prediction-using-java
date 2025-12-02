@@ -1,0 +1,10 @@
+StudentID,CGPA,Internships,Projects,Workshops,AptitudeScore,SoftSkillsRating,ExtracurricularActivities,PlacementTraining,SSC_Marks,HSC_Marks,PredictedStatus,PredictionProbability
+1111,8.9,3,3,5,67,3,Yes,Yes,78,79,NotPlaced,0.394372
+StudentID,CGPA,Internships,Projects,Workshops,AptitudeScore,SoftSkillsRating,ExtracurricularActivities,PlacementTraining,SSC_Marks,HSC_Marks,PredictedStatus,PredictionProbability
+1,9,3,4,5,90,4,Yes,Yes,89,90,Placed,0.959847
+StudentID,CGPA,Internships,Projects,Workshops,AptitudeScore,SoftSkillsRating,ExtracurricularActivities,PlacementTraining,SSC_Marks,HSC_Marks,PredictedStatus,PredictionProbability
+9999,8.9,0,1,1,66,3.8,No,No,62,66,NotPlaced,0.0246026
+StudentID,CGPA,Internships,Projects,Workshops,AptitudeScore,SoftSkillsRating,ExtracurricularActivities,PlacementTraining,SSC_Marks,HSC_Marks,PredictedStatus,PredictionProbability
+10000,8.4,0,1,1,66,3.8,No,No,62,66,NotPlaced,0.0199032
+StudentID,CGPA,Internships,Projects,Workshops,AptitudeScore,SoftSkillsRating,ExtracurricularActivities,PlacementTraining,SSC_Marks,HSC_Marks,PredictedStatus,PredictionProbability
+10,6,1,1,0,84,3.9,No,Yes,75,71,NotPlaced,0.103528
